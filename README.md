@@ -37,3 +37,17 @@ Category Summary
 Client Notification
 
 
+# Main Goals
+
+## The project focuses on:
+
+Cleaning raw data
+Handling malformed records
+Validating input
+Processing records in batches
+Classifying form submissions
+Storing structured output
+Safely writing files
+Retrying failed operations
+Applying rate limits
+Handling unexpected failures gracefully
