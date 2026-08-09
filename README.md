@@ -2,29 +2,38 @@
 
 A Python-based data engineering project that processes client form submissions from raw input to structured output.
 
-The pipeline cleans and validates incoming records, handles malformed data, classifies each submission, stores processed results in CSV format, summarizes the data, and sends client email notifications with retry and rate-limit handling.
+The pipeline reads raw form submissions, cleans and validates the data, classifies each valid submission, writes the processed results to a CSV file, creates a category summary, and sends client notifications with retry and rate-limit handling.
 
-## Pipeline Flow
+The main focus of this project is building a small but reliable data pipeline that can handle malformed input, service failures, incomplete records, and file-writing issues without crashing.
+
+---
+
+## Project Overview
+
+This project simulates a client intake workflow where form submissions are collected and processed through multiple stages.
+
+Each submission contains:
+
+- Name
+- Email
+- Role
+- Message
+
+The pipeline takes those raw records and processes them through several stages:
+
 
 Raw Form Submissions
-→ Data Cleaning
-→ Validation
-→ Classification
-→ Structured CSV Output
-→ Summary
-→ Client Email Notification
+        ↓
+Data Cleaning
+        ↓
+Validation
+        ↓
+Classification
+        ↓
+Processed CSV Output
+        ↓
+Category Summary
+        ↓
+Client Notification
 
-## Data Engineering Concepts Used
 
-- Data ingestion from raw form submissions
-- Data cleaning and normalization
-- Schema and input validation
-- Handling malformed records
-- Fault-tolerant pipeline design
-- Safe file writing
-- Structured CSV output
-- Data aggregation and summarization
-- Retry logic
-- Rate limiting
-- Graceful error handling
-- Automated testing with pytest
